@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Реклама — ТК «Синегорье»</title>
+  <link rel="stylesheet" href="css/null.css">
+  <link rel="stylesheet" href="css/header_style.css">
+  <link rel="stylesheet" href="css/footer_css.css">
+  <link rel="stylesheet" href="css/reklama.css">
+</head>
+<body>
+
+  <header>
+    <div class="logo">
+      <a href="index.html">
+        <img src="header_img/image 2.png" alt="Синегорье">
+      </a>
+    </div>
+
+    <nav>
+      <a href="vokzal.html">Автовокзал</a>
+      <a href="shop.html">Магазины</a>
+      <a href="shop.html#s1">Новости</a>
+      <a href="arenda.html">Арендаторам</a>
+      <a href="reklama.html">Реклама</a>
+      <a href="">Контакты</a>
+    </nav>
+
+    <div class="burger" id="burger">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>Размещение рекламы<br>в ТК «Синегорье»</h1>
+      <div class="hero-buttons">
+        <a href="#" class="download">Скачать презентацию</a>
+        <a href="#" class="more">Подробнее</a>
+      </div>
+    </section>
+
+    <section class="contact">
+      <h2>По вопросам размещения рекламы<br>в ТК «Синегорье»</h2>
+      <p>Пишите <a href="mailto:arenda_sinegorie@mail.ru">arenda_sinegorie@mail.ru</a></p>
+      <p>или</p>
+      <button class="cta-btn">отправить заявку</button>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-list">
+      <div class="footer-block footer-first-block">
+        <div class="footer-colum1 colum">
+          <a href=""><img src="footerimg/logo-white.svg" alt="" class="logo-white"></a>
+          <p class="footer-adress">г. Челябинск, ул С. Разина</p>
+          <div class="social-items">
+            <a href="https://vk.com/sinegorie_tk"><img src="footerimg/vkontakte.svg" alt="" class="social-item"></a>
+            <a href="https://t.me/F1xasasasasa"><img src="footerimg/telegram.svg" alt="" class="social-item"></a>
+          </div>
+        </div>
+
+        <div class="footer-colum2 colum">
+          <div class="footer-info-items">
+            <p class="footer-info-name footer-alt-color">Справочная автовокзала:</p>
+            <p class="footer-info-text">8-800-555-35-35</p>
+          </div>
+          <div class="footer-info-items">
+            <p class="footer-info-name footer-alt-color">Часы работы:</p>
+            <div class="footer-info-text-items">
+              <p class="footer-info-text">Пн-Пт 6:00 - 22:00</p>
+              <p class="footer-info-text">Сб-Вс 9:00 - 18:00</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-block footer-second-block">
+        <div class="footer-colum3 colum">
+          <div class="footer-nav-list-items">
+            <ul>
+              <a class="q1" href="vokzal.html"><li>Автовокзал</li></a>
+              <a class="q1" href="shop.html"><li>Магазины</li></a>
+              <a class="q1" href="shop.html#s1"><li>Новости</li></a>
+              <a class="q1" href=""><li>Фотогалерея</li></a>
+            </ul>
+          </div>
+          <div class="footer-nav-list-items">
+            <ul>
+              <a class="q1" href=""><li>О комплексе</li></a>
+              <a class="q1" href="arenda.html"><li>Арендаторам</li></a>
+              <a class="q1" href="reklama.html"><li>Реклама</li></a>
+              <a class="q1" href=""><li>Контакты</li></a>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-colum4 colum">
+          <p class="footer-alt-color">Политика конфиденциальности</p>
+          <p class="footer-alt-color">Сайт создали — Page creators</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const burger = document.getElementById('burger');
+    const nav = document.querySelector('nav');
+    burger.addEventListener('click', () => {
+      nav.classList.toggle('active');
+    });
+  </script>
+</body>
+</html>

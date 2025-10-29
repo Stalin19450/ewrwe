@@ -1,0 +1,215 @@
+  :root {
+      --accent: #5EA0D3;
+      --orange: #ffb34d;
+      --header-height: 70px;
+      --footer-bg: #1c3555;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: "Inter", sans-serif;
+      background: var(--accent);
+      color: #fff;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+
+    header {
+      width: 100%;
+      height: var(--header-height);
+      background: var(--accent);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 0 40px;
+      position: fixed;
+      top: 0;
+      left: 0;
+      z-index: 1000;
+    }
+
+    .logo img {
+      height: 50px;
+      width: auto;
+    }
+
+    nav {
+      display: flex;
+      gap: 30px;
+      align-items: center;
+    }
+
+    nav a {
+      color: black;
+      text-decoration: none;
+      font-weight: 500;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      opacity: 0.8;
+    }
+
+    .burger {
+      display: none;
+      flex-direction: column;
+      gap: 5px;
+      cursor: pointer;
+    }
+
+    .burger span {
+      width: 25px;
+      height: 3px;
+      background: black;
+      border-radius: 3px;
+      transition: 0.3s;
+    }
+
+    main {
+      flex: 1;
+      width: 100%;
+      margin-top: var(--header-height);
+      background-image: url('/arendaimg/photo.png');
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .hero {
+      width: 100%;
+      padding: 160px 80px 100px;
+      background: rgba(0, 0, 0, 0.45);
+      backdrop-filter: blur(3px);
+      text-align: left;
+    }
+
+    .hero h1 {
+      font-size: 2.4rem;
+      line-height: 1.3;
+      margin-bottom: 30px;
+    }
+
+    .hero-buttons {
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .hero-buttons a {
+      padding: 12px 25px;
+      border-radius: 25px;
+      font-size: 16px;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+
+    .download {
+      background: var(--orange);
+      color: #000;
+    }
+
+    .more {
+      border: 2px solid #fff;
+      color: #fff;
+    }
+
+    .hero-buttons a:hover {
+      transform: translateY(-3px);
+    }
+    .contact {
+      background: var(--accent);
+      padding: 100px 20px;
+      text-align: center;
+    }
+
+    .contact h2 {
+      font-size: 1.8rem;
+      margin-bottom: 25px;
+    }
+
+    .contact p {
+      font-size: 1rem;
+      margin: 5px 0;
+    }
+
+    .contact a {
+      color: #fff;
+      text-decoration: underline;
+    }
+
+    .contact .cta-btn {
+      margin-top: 25px;
+      background: var(--orange);
+      color: #000;
+      border: none;
+      border-radius: 30px;
+      padding: 12px 30px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .contact .cta-btn:hover {
+      background: #ffd280;
+    }
+
+    
+    .social-items {
+      display: flex;
+      gap: 10px;
+    }
+
+    .social-item {
+      width: 24px;
+      height: 24px;
+    }
+
+    
+
+    .footer-alt-color {
+      color: #cdd4dd;
+    }
+
+    @media (max-width: 900px) {
+      nav {
+        display: none;
+        position: absolute;
+        top: var(--header-height);
+        left: 0;
+        width: 100%;
+        background: var(--accent);
+        flex-direction: column;
+        padding: 20px 0;
+      }
+
+      nav.active {
+        display: flex;
+      }
+
+      .burger {
+        display: flex;
+      }
+
+      .hero {
+        padding: 120px 25px 80px;
+      }
+
+      .hero h1 {
+        font-size: 1.8rem;
+      }
+
+      .hero-buttons {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+    
+    }

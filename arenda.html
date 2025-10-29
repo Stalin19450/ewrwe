@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewpo rt" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/null.css">
+    <link rel="stylesheet" href="css/footer_css.css">
+    <link rel="stylesheet" href="css/header_style.css">
+    <link rel="stylesheet" href="css/arenda.css">
+    <title>Арендаторам</title>
+</head>
+<body>
+<header class="header">
+    <div class="header-left">
+        <div class="triangles"></div>
+        <div class="logo">
+            <a href="shop.html"><img src="header_img/image 2.png" alt="Синегорье" /></a>
+        </div>
+    </div>
+    <button class="burger-menu" aria-label="Toggle navigation">
+        <span class="burger-icon"></span>
+    </button>
+    <nav class="nav">
+        <ul class="nav-list">
+            <li><a href="vokzal.html">Автовокзал</a></li>
+            <li><a href="reklama.html">Реклама</a></li>
+            <li><a href="/shop.html#s1">Новости</a></li>
+            <li><a href="#">Фотогалерея</a></li>
+            <li><a href="#">Контакты</a></li>
+        </ul>
+    </nav>
+</header>
+<main>
+    <h1>Информация для арендадателей</h1>
+    <div class="map">  
+        <div class="map_selector">
+            <p class="selector_text">Этажи</p>
+            <div class="selector-items">
+                <button class="selector" onclick="showFloor(1)">1</button>
+                <button class="selector" onclick="showFloor(2)">2</button>
+                <button class="selector" onclick="showFloor(3)">3</button>
+            </div> 
+        </div> 
+        <div class="map-img" id="floor_items">
+            <img class="floor_item-alt" id="floorplan1" src="arendaimg/plan1.png">
+            <img class="floor_item" id="floorplan2" src="arendaimg/plan2.png">
+            <img class="floor_item" id="floorplan3" src="arendaimg/plan3.png">
+        </div>
+    </div>
+    <div class="price">
+        <p class="price-text">Цены</p>
+        <div class="price-list">
+            <div class="card">
+                <p class="size">Ларек - >3 кв. м</p>
+                <ul>
+                    <li>3000 р / мес</li>
+                    <li>30000 р / год</li>
+                </ul>
+                <button class="card-button">Арендовать</button>
+            </div>
+            <div class="card">
+                <p class="size">Ларек - >3 кв. м</p>
+                <ul>
+                    <li>3000 р / мес</li>
+                    <li>30000 р / год</li>
+                </ul>
+                <button class="card-button">Арендовать</button>
+            </div>
+            <div class="card">
+                <p class="size">Ларек - >3 кв. м</p>
+                <ul>
+                    <li>3000 р / мес</li>
+                    <li>30000 р / год</li>
+                </ul>
+                <button class="card-button">Арендовать</button>
+            </div>
+        </div>
+    </div>
+</main>
+<footer>
+        <div class="footer-list">
+            <div class="footer-block footer-first-block">
+                <div class="footer-colum1 colum">
+                    <a href=""><img src="footerimg/logo-white.svg" alt="" class="logo-white"></a>
+                    <p class="footer-adress">г. Челябинск, ул С. Разина</p>
+                    <div class="social-items">
+                        <a href="https://vk.com/sinegorie_tk"><img src="footerimg/vkontakte.svg" alt="" class="social-item"></a>
+                        <a href="https://t.me/F1xasasasasa"><img src="footerimg/telegram.svg" alt="" class="social-item"></a>
+                    </div>
+                </div>
+                <div class="footer-colum2 colum">
+                    <div class="footer-info-items">
+                        <p class="footer-info-name footer-alt-color">Справочная автовокзала:</p>
+                        <p class="footer-info-text">8-800-555-35-35</p>
+                    </div>
+                    <div class="footer-info-items">
+                        <p class="footer-info-name footer-alt-color">Часы работы:</p>
+                        <div class="footer-info-text-items">
+                            <p class="footer-info-text">Пн-Пт 6:00 - 22:00</p>
+                            <p class="footer-info-text">Сб-Вс 9:00 - 18:00</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-block footer-second-block">
+                <div class="footer-colum3 colum">
+                    <div class="footer-nav-list-items">
+                        <ul>
+                            <a class="q1" href=""><li>Автовокзал</li></a>
+                            <a class="q1" href="shop.html"><li>Магазин</li></a>
+                            <a class="q1" href="shop.html#s1"><li>Новости</li></a>
+                            <a class="q1" href=""><li>Фотогалерея</li></a>
+                        </ul>
+                    </div>
+                    <div class="footer-nav-list-items">
+                        <ul>
+                            <a class="q1" href=""><li>О комплексе</li></a>
+                            <a class="q1" href="arenda.html"><li>Арендаторам</li></a>
+                            <a class="q1" href="reklama.html"><li>Реклама</li></a>
+                            <a class="q1" href=""><li>Контакты</li></a>
+                        </ul>
+                    </div>
+                </div>
+                <div class="footer-colum4 colum">
+                    <p class="footer-alt-color">Политика конфидициальности</p>
+                    <p class="footer-alt-color">Сайт создали - Page creators</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+    <script>document.addEventListener('DOMContentLoaded', () => {
+        const burgerMenu = document.querySelector('.burger-menu');
+        const nav = document.querySelector('.nav');
+        const navLinks = document.querySelectorAll('.nav-list a');
+
+        if (!burgerMenu || !nav) {
+            console.error('Burger menu or nav element not found!');
+            return;
+        }
+
+        burgerMenu.addEventListener('click', () => {
+            console.log('Burger clicked, toggling classes...');
+            burgerMenu.classList.toggle('active');
+            nav.classList.toggle('active');
+        });
+
+        navLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                console.log('Nav link clicked, closing menu...');
+                burgerMenu.classList.remove('active');
+                nav.classList.remove('active');
+            });
+        });
+    });
+</script>
+    </body>
+</html>
+</html>
